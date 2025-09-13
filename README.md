@@ -13,3 +13,4 @@ If you are developing a production application, we recommend using TypeScript wi
 "# Noxstools.com-" 
 "# project_noxs_001" 
 "# project_noxs_001" 
+"# new_projects_nox" 
