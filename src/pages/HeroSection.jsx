@@ -40,13 +40,15 @@ export default function HeroSection() {
           transition={{ delay: 0.7, duration: 0.8 }}
           className="mt-10 flex flex-col sm:flex-row gap-4"
         >
-          <Link
-            to="/signup"
-            className="flex items-center justify-center gap-2 px-8 py-3 bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-semibold rounded-lg shadow-md hover:shadow-xl hover:scale-105 transform transition duration-300"
-          >
-            <FaRocket className="text-white" />
-            Get Started
-          </Link>
+     <a
+  href="https://app.noxstools.com/signup/cart"
+  className="flex items-center justify-center gap-2 px-8 py-3 bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-semibold rounded-lg shadow-md hover:shadow-xl hover:scale-105 transform transition duration-300"
+>
+  <FaRocket className="text-white" />
+  Get Started
+</a>
+     
+
           <Link
             to="/about"
             className="flex items-center justify-center gap-2 px-8 py-3 bg-gray-100 text-gray-900 font-semibold rounded-lg shadow-md hover:bg-gray-200 transition duration-300"

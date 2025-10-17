@@ -1,6 +1,7 @@
 import { Outlet } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import LiveChatWidget from "../components/LiveChatWidget";
 
 export default function MainLayout() {
   return (
@@ -9,13 +10,14 @@ export default function MainLayout() {
       <Navbar></Navbar>
 
       {/* Main content */}
-      <main className="flex-1 container mx-auto">
+      <main>
         <Outlet /> {/* এখানে রাউটের পেজ লোড হবে */}
-        
+       
       </main>
 
       {/* Footer */}
       <Footer />
+       
     </div>
   );
 }

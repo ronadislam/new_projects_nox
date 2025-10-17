@@ -1,82 +1,119 @@
-import { useEffect, useState } from "react";
-import Loader from "../components/Loader";
+import React from "react";
 
-export default function About() {
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    // Fake delay for loader (1.2s)
-    const timer = setTimeout(() => setLoading(false), 1200);
-    return () => clearTimeout(timer);
-  }, []);
-
-  if (loading) return <Loader />;
-
+const Policy = () => {
   return (
-    <div className="container mx-auto max-w-5xl px-4 py-12 text-gray-800">
-      {/* Page Title */}
-      <h1 className="text-4xl font-extrabold text-center mb-12 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-        About Us & Policies
-      </h1>
-
-      {/* Privacy Policy */}
-      <section className="mb-10 bg-white p-6 md:p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
-        <h2 className="text-2xl font-bold mb-4 text-blue-600">Privacy Policy</h2>
-        <p className="mb-4 leading-relaxed">
-          At <strong>seobdtools</strong>, we value your privacy and are committed
-          to safeguarding your personal data.
+    <div className="min-h-screen bg-gray-50 py-10 px-4 sm:px-6 lg:px-8">
+      {/* Header Banner */}
+      <div className="max-w-4xl mx-auto text-center mb-10">
+        <h1 className="text-4xl font-extrabold text-indigo-600 mb-2">Privacy Policy</h1>
+        <p className="text-lg text-gray-700">
+          Protecting your privacy is our top priority at <strong>NoxsTools</strong>
         </p>
-        <p className="leading-relaxed">
-          We may collect information such as your name, email, payment details,
-          and non-personal data (IP, browser type, usage behavior) to improve
-          our services.
-        </p>
-      </section>
+      </div>
 
-      {/* Refund Policy */}
-      <section className="mb-10 bg-white p-6 md:p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
-        <h2 className="text-2xl font-bold mb-4 text-green-600">Refund Policy</h2>
-        <p className="mb-4">
-          Your satisfaction matters. Refunds are available in these cases:
-        </p>
-        <ul className="list-disc pl-6 space-y-2">
-          <li>Service failure as described</li>
-          <li>Unresolved technical issues</li>
-          <li>Cancellation within allowed period</li>
-        </ul>
-        <h3 className="text-lg font-semibold mt-4">How to Request a Refund</h3>
-        <ol className="list-decimal pl-6 space-y-2 mt-2">
-          <li>Email support@seobdtools.com</li>
-          <li>Provide issue details for evaluation</li>
-          <li>Refund processed if eligible</li>
-        </ol>
-      </section>
+      {/* Policy Sections */}
+      <div className="max-w-4xl mx-auto space-y-8">
+        {/* Consent */}
+        <section className="bg-white p-6 rounded-xl shadow-lg border-l-4 border-indigo-600">
+          <h2 className="text-2xl font-bold text-indigo-600 mb-3">Consent</h2>
+          <p>
+            By using our website, you consent to this Privacy Policy and agree to its terms.
+          </p>
+        </section>
 
-      {/* Terms of Service */}
-      <section className="mb-10 bg-white p-6 md:p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
-        <h2 className="text-2xl font-bold mb-4 text-purple-600">Terms of Service</h2>
-        <ul className="list-disc pl-6 space-y-2">
-          <li>No account sharing or reselling</li>
-          <li>Designed for small entrepreneurs</li>
-          <li>Verification may apply</li>
-          <li>Shared accounts may face downtime</li>
-          <li>Auto-renewal unless canceled</li>
-        </ul>
-      </section>
+        {/* Information We Collect */}
+        <section className="bg-white p-6 rounded-xl shadow-lg border-l-4 border-green-500">
+          <h2 className="text-2xl font-bold text-green-500 mb-3">Information We Collect</h2>
+          <p className="mb-2">
+            The information we ask you to provide and the reasons for requesting it will be made clear at the time of collection.
+          </p>
+          <ul className="list-disc list-inside space-y-1">
+            <li><strong>Contacting us:</strong> Name, email, phone, message contents/attachments.</li>
+            <li><strong>Account registration:</strong> Name, company, address, email, phone.</li>
+          </ul>
+        </section>
 
-      {/* Contact */}
-      <section className="bg-white p-6 md:p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
-        <h2 className="text-2xl font-bold mb-4 text-red-600">Contact Us</h2>
-        <p>
-          Questions? Email us at{" "}
+        {/* How We Use Your Information */}
+        <section className="bg-white p-6 rounded-xl shadow-lg border-l-4 border-yellow-500">
+          <h2 className="text-2xl font-bold text-yellow-500 mb-3">How We Use Your Information</h2>
+          <ul className="list-disc list-inside space-y-1">
+            <li>Provide, operate, and maintain our website</li>
+            <li>Improve, personalize, and expand our website</li>
+            <li>Understand and analyze how you use our website</li>
+            <li>Develop new products, services, features, and functionality</li>
+            <li>Communicate with you, including updates and marketing</li>
+            <li>Send emails</li>
+            <li>Detect and prevent fraud</li>
+          </ul>
+        </section>
+
+        {/* Log Files */}
+        <section className="bg-white p-6 rounded-xl shadow-lg border-l-4 border-purple-500">
+          <h2 className="text-2xl font-bold text-purple-500 mb-3">Log Files</h2>
+          <p>
+            NoxsTools uses log files, which may include IP addresses, browser type, ISP, date/time,
+            referring/exit pages, and clicks. This data helps analyze trends, manage the site,
+            track user movements, and gather demographic info. It is not linked to personal info.
+          </p>
+        </section>
+
+        {/* Cookies */}
+        <section className="bg-white p-6 rounded-xl shadow-lg border-l-4 border-pink-500">
+          <h2 className="text-2xl font-bold text-pink-500 mb-3">Cookies and Web Beacons</h2>
+          <p>
+            We use cookies to store information like visitor preferences and pages visited.
+            This optimizes your experience by customizing content. You can disable cookies in your browser.
+          </p>
+        </section>
+
+        {/* Advertising Partners */}
+        <section className="bg-white p-6 rounded-xl shadow-lg border-l-4 border-indigo-400">
+          <h2 className="text-2xl font-bold text-indigo-400 mb-3">Advertising Partners</h2>
+          <p>
+            Third-party ads may use cookies, JavaScript, or web beacons. NoxsTools does not control these
+            cookies. Please check their privacy policies for details and opt-out instructions.
+          </p>
+        </section>
+
+        {/* CCPA */}
+        <section className="bg-white p-6 rounded-xl shadow-lg border-l-4 border-red-500">
+          <h2 className="text-2xl font-bold text-red-500 mb-3">CCPA Privacy Rights</h2>
+          <p>
+            California residents can request disclosure, deletion, or opt-out of the sale of their personal data.
+            We respond within one month. Contact us to exercise your rights.
+          </p>
+        </section>
+
+        {/* GDPR */}
+        <section className="bg-white p-6 rounded-xl shadow-lg border-l-4 border-teal-500">
+          <h2 className="text-2xl font-bold text-teal-500 mb-3">GDPR Data Protection Rights</h2>
+          <p>
+            EU users have the right to access, correct, erase, restrict, object to processing, and data portability.
+            Requests will be responded to within one month. Contact us to exercise your rights.
+          </p>
+        </section>
+
+        {/* Children */}
+        <section className="bg-white p-6 rounded-xl shadow-lg border-l-4 border-gray-500">
+          <h2 className="text-2xl font-bold text-gray-700 mb-3">Children’s Information</h2>
+          <p>
+            NoxsTools does not knowingly collect personal information from children under 13.
+            If you believe your child has provided information, contact us to remove it.
+          </p>
+        </section>
+
+        {/* Back to Home Button */}
+        <div className="text-center mt-10">
           <a
-            href="mailto:support@seobdtools.com"
-            className="text-blue-600 underline"
+            href="/"
+            className="inline-block bg-indigo-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-indigo-700 transition"
           >
-            support@seobdtools.com
+            Back to Home
           </a>
-        </p>
-      </section>
+        </div>
+      </div>
     </div>
   );
-}
+};
+
+export default Policy;

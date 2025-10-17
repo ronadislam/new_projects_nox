@@ -1,11 +1,11 @@
 import React from 'react';
 
-const Tools = () => {
+const Login = () => {
     return (
         <div>
-            Tools
+            Login
         </div>
     );
 };
 
-export default Tools;
+export default Login;

@@ -1,0 +1,76 @@
+export const packages = [
+  {
+    name: "Basic Package",
+    price: "৳450/M",
+    features: [
+      "Semrush", "Moz pro", "Ubersuggest", "Skill Share", "Woorank", "Yazo", "Canva Pro",
+    ],
+  },
+  {
+    name: "AI Package",
+    price: "৳1999/M",
+    features: [
+      "Runwayml", "Hailuo.ai", "jogg.ai", "video Express", "Heygen", "Ideogram",
+      "Leonardo.ai", "sora.ai", "Picluman", "Magiclight", "Digen.ai", "Artistly",
+      "you.com", "Tallkingphto", "Ai Video Bulder", "Babbily", "Airbrush",
+    ],
+  },
+  {
+    name: "Havvey Package",
+    price: "৳1199/M",
+    features: [
+      "jogg.ai", "ilovepdf", "paperpal", "babbily.ai", "ask.ai", "Grok.ai", "Digen.ai",
+      "Semrush", "Vmake.ai", "Speechelo", "ideogram", "Leonardo.ai", "Tallkingphoto",
+      "ai video bulder", "deep.ai", "Figma", "beutifull.ai", "happyscribe", "picluman.ai",
+      "lalas.ai", "rewrityfy", "artstyle", "contextmind", "video express", "Heygen.ai",
+      "recreft.ai", "kittl", "copayscape.ai", "yazo", "you.com", "tubemagic",
+      "stellwriter", "hix.ai", "zonguru", "ubersuggest", "moz pro", "seobilty",
+      "mearchinformer", "screpy", "woorank", "similarweb", "backlink repository",
+      "sellthetrand", "mangools", "Neuronwriter", "storybass", "wordtune", "Grammerly",
+      "Seo site checkup", "seoptimer", "sarpastet", "writerzen", "scite.ai", "smodin.ai",
+      "jenni.ai", "texta.ai", "Blackbox.ai", "chatgpt plus", "note gpt", "Katteb.ai",
+      "niche scraper", "lingux", "Hellium 10", "jasper", "originality.ai", "Closercopy",
+      "Wordhero", "Nicess", "Frase.ai", "Quillboat", "zebracat", "Airbrush", "perplxity.ai",
+      "motionarry", "vidiq", "flexclip", "storyblocks", "Envato elements", "img upscelar",
+      "invideo.io", "toons ai", "pngtree", "Freepik", "Lovepik", "HUmanpal", "revoicer",
+      "steve.ai", "Placite", "Flaticon", "Iconscout", "Epidmicsound", "creattie", "icons8",
+      "scapginuesapp", "canva pro", "Pikbest", "Skill share", "Scribd", "codeacademy",
+      "Udemy", "Coursera", "Linkdin Larning", "subeasy.ai", "Minvo", "Blankist",
+      "Gunuelements", "Capcut pro", "uizard", "Imgkits", "Relume", "Up Coming Tools +++",
+    ],
+  },
+  {
+    name: "Seo Package",
+    price: "৳700/M",
+    features: [
+      "Semrush", "Tubemagic", "ubersuggest", "moz pro", "yazo", "seobilty", "Similarweb",
+      "Labrika", "Spyfu", "Screpy", "Woorank", "Backlink Repository", "Ispoinage",
+      "Seo Site Checkup", "Seoptimer", "Serpestat", "Vidiq", "Neuronwriter", "Mangools",
+      "Grammerly", "Frase", "Storybass",
+    ],
+  },
+  {
+    name: "Content Package",
+    price: "৳820/M",
+    features: [
+      "Chatgpt plus", "Hix.ai", "iAsk.ai", "Grok.ai", "Rewrityfy.ai", "you.com",
+      "perplexity", "contextmind", "stellwriter", "wordtune", "Grammerly", "Quillbot",
+      "writerzen", "smodin.io", "Jenni.ai", "Blackbox.ai", "Texta.ai", "Notegpt",
+      "Katteb.ai", "Jasper.ai", "Closercopy", "Wordhero", "Frase.ai", "Copyscape.ai",
+      "Helium 10",
+    ],
+  },
+  {
+    name: "Video Package",
+    price: "৳950/M",
+    features: [
+      "Envato Elements", "Storyblocks", "Motionarry", "Leonardo.ai", "Freepik", "iconscount",
+      "Epidmicsound", "vamke.ai", "speecheolo", "Revoicer", "Tallkingphoto", "Ai video bulder",
+      "Piclumen", "lalas.ai", "Artstyle", "Video express", "Kittl", "Tubemagic",
+      "Airbrush.ai", "Vidiq", "Flexclip", "img upscler", "invideo.io", "toons.ai",
+      "pngtree", "Lovepik", "Humanpal", "steve.ai", "Placite", "Flaticon", "icons8",
+      "skatchginuesapp", "crattie", "Canva pro", "Pikbest", "Subeasy.ai", "Minvo", "Capcut",
+      "uizard.ai", "imgkits",
+    ],
+  },
+];
